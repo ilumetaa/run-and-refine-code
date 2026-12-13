@@ -8,6 +8,9 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import "@fontsource/jersey-10/latin-400.css";
+@import "@fontsource/jersey-15/latin-400.css";
+@import "./game/foundry.css";
 
 @custom-variant dark (&:is(.dark *));
 

@@ -1,0 +1,60 @@
+{
+  "source": "code-archive",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "React pixel-art foundry game",
+      "outcome": "Adapt to the existing TanStack app",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "assets",
+      "source": "Bundled PNG sprites and textures",
+      "outcome": "Move to Lovable Assets",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "records",
+      "source": "Device-local game progress",
+      "outcome": "Preserve existing save format",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "auth",
+      "source": "No accounts or authentication call sites",
+      "outcome": "Not applicable",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "database",
+      "source": "No external database or schema",
+      "outcome": "Not applicable",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "providers",
+      "source": "Web Audio; no external service calls",
+      "outcome": "Preserve synthesized audio",
+      "status": "preserved",
+      "next_action": "Audio synthesis preserved; audible output not checked in headless browser."
+    },
+    {
+      "capability": "verification",
+      "source": "Game controls, saves, economy, and rendering",
+      "outcome": "Run tests and browser checks",
+      "status": "verified",
+      "next_action": "None"
+    }
+  ],
+  "verification": {
+    "typecheck": "passed",
+    "tests": "9 passed",
+    "browser": "Desktop and mobile rendering, help, gear placement, tower link, spin income, reload, and reset passed",
+    "review": "All four independent findings fixed; reset callback and invalid mineral IDs fixed as well"
+  }
+}

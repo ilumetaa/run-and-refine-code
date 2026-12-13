@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep the imported game in src/game, with pure simulation in game.ts and canvas rendering in stage.ts; this preserves independently testable gameplay.
+- Load Foundry lazily behind ClientOnly because its pixel renderer and saved-game initialization require browser APIs.
+- Keep original PNG graphics in Lovable Assets and resolve them through src/game/assets.ts so published builds do not depend on relative sprite paths.
